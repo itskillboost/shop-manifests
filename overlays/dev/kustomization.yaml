@@ -3,7 +3,7 @@ kind: Kustomization
 namespace: shop-dev
 resources:
   - ../../base
-  - order-api-rollout.yaml        # 이 줄 추가
+  - adv2-order-api-analysis.yaml
 labels:
   - pairs: { env: dev }
 replicas:
