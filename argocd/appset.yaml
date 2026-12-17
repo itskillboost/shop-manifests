@@ -1,0 +1,31 @@
+apiVersion: argoproj.io/v1alpha1
+kind: ApplicationSet
+metadata:
+  name: shop
+  namespace: argocd
+spec:
+  goTemplate: true
+  generators:
+    - git:
+        repoURL: https://github.com/itskillboost/shop-manifests.git
+        revision: main
+        directories:
+          - path: overlays/*
+  template:
+    metadata:
+      name: 'shop-{{.path.basename}}'
+    spec:
+      project: default
+      source:
+        repoURL: https://github.com/itskillboost/shop-manifests.git
+        targetRevision: main
+        path: '{{.path.path}}'
+      destination:
+        server: https://kubernetes.default.svc
+        namespace: 'shop-{{.path.basename}}'
+      syncPolicy:
+        automated:
+          prune: true
+          selfHeal: true
+        syncOptions:
+          - CreateNamespace=true
