@@ -13,10 +13,10 @@ replicas:
 images:
   - name: shop/frontend
     newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/frontend
-    newTag: "7a7268b"
+    newTag: "07c0f66"
   - name: shop/product-api
     newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/product-api
-    newTag: "7a7268b"
+    newTag: "07c0f66"
   - name: shop/order-api
     newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/order-api
-    newTag: "7a7268b"
+    newTag: "07c0f66"
