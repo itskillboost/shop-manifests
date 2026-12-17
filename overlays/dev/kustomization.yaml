@@ -21,10 +21,3 @@ images:
   - name: shop/order-api
     newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/order-api
     newTag: "d2a9864"
-# 장애 훈련 ④ — 이 블록을 삭제하면 정상으로 복원된다
-patches:
-  - target: { kind: Deployment, name: order-api }
-    patch: |-
-      - op: add
-        path: /spec/template/spec/containers/0/env
-        value: [{ name: BREAK_ORDERS, value: "1" }]
