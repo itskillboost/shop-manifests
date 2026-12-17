@@ -3,12 +3,13 @@ kind: Kustomization
 namespace: shop-prod
 resources:
   - ../../base
+  - order-api-rollout.yaml
 labels:
   - pairs: { env: prod }
 replicas:
   - { name: frontend, count: 3 }
   - { name: product-api, count: 3 }
-  - { name: order-api, count: 3 }
+  - { name: order-api, count: 0 }
 # 이미지 주소와 태그 — Jenkins(또는 set-images.sh)가 이 아래 값만 고쳐 커밋한다
 images:
   - name: shop/frontend
