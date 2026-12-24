@@ -12,11 +12,11 @@ replicas:
 # 이미지 주소와 태그 — Jenkins(또는 set-images.sh)가 이 아래 값만 고쳐 커밋한다
 images:
   - name: shop/frontend
-    newName: ACCOUNT_ID.dkr.ecr.ap-northeast-2.amazonaws.com/shop/frontend
-    newTag: "initial"
+    newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/frontend
+    newTag: "385981d"
   - name: shop/product-api
-    newName: ACCOUNT_ID.dkr.ecr.ap-northeast-2.amazonaws.com/shop/product-api
-    newTag: "initial"
+    newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/product-api
+    newTag: "385981d"
   - name: shop/order-api
-    newName: ACCOUNT_ID.dkr.ecr.ap-northeast-2.amazonaws.com/shop/order-api
-    newTag: "initial"
+    newName: 033501313357.dkr.ecr.ap-northeast-2.amazonaws.com/shop/order-api
+    newTag: "385981d"
